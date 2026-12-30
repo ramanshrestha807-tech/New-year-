@@ -1,0 +1,475 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy New Year Jenisha ❤️</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    background: linear-gradient(135deg,#160b25,#65194f,#d63384);
+    color: white;
+    text-align: center;
+    overflow-x: hidden;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 650px;
+    margin: auto;
+    padding: 55px 18px;
+}
+
+.small {
+    letter-spacing: 4px;
+    color: #ffc8e2;
+    font-size: 13px;
+}
+
+h1 {
+    font-size: clamp(38px,9vw,60px);
+    margin: 25px 0;
+    text-shadow: 0 0 25px #ff75b8;
+}
+
+.name {
+    color: #ffb5d8;
+    font-style: italic;
+}
+
+p {
+    line-height: 1.9;
+}
+
+.intro {
+    color: #ffe4f1;
+    font-size: 17px;
+}
+
+h2 {
+    margin: 35px 0 20px;
+    color: #ffd0e5;
+}
+
+button, .upload-label {
+    display: inline-block;
+    margin: 12px 5px;
+    padding: 13px 22px;
+    background: #ff75ae;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    font-size: 15px;
+    cursor: pointer;
+    box-shadow: 0 0 15px #ff75ae;
+}
+
+button:hover, .upload-label:hover {
+    transform: scale(1.05);
+}
+
+.countdown {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 30px 0;
+    flex-wrap: wrap;
+}
+
+.time {
+    background: #ffffff18;
+    border: 1px solid #ffffff40;
+    border-radius: 15px;
+    padding: 15px;
+    min-width: 70px;
+}
+
+.time strong {
+    display: block;
+    font-size: 25px;
+    color: #ffb5d8;
+}
+
+.time span {
+    font-size: 11px;
+}
+
+.card {
+    background: #ffffff15;
+    border: 1px solid #ffffff40;
+    padding: 23px;
+    margin-top: 25px;
+    border-radius: 20px;
+    box-shadow: 0 5px 25px #0003;
+}
+
+#surprise {
+    display: none;
+    line-height: 2;
+    animation: appear 1s ease;
+}
+
+@keyframes appear {
+    from {opacity:0; transform:translateY(25px);}
+    to {opacity:1; transform:translateY(0);}
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 2px solid #ffb5d8;
+    box-shadow: 0 0 15px #ff75ae70;
+}
+
+.gallery img:first-child:last-child {
+    grid-column: 1 / -1;
+}
+
+input[type=file] {
+    display: none;
+}
+
+audio {
+    width: 100%;
+    margin-top: 15px;
+}
+
+#musicName {
+    color: #ffd0e5;
+    font-size: 13px;
+    margin-top: 10px;
+}
+
+.heart {
+    position: fixed;
+    bottom: -30px;
+    pointer-events: none;
+    animation: float 7s linear forwards;
+    z-index: 5;
+}
+
+@keyframes float {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+footer {
+    margin-top: 45px;
+    color: #ffd0e5;
+    font-size: 13px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="small">✨ A NEW BEGINNING • 2027 ✨</div>
+
+    <h1>
+        Happy New Year
+        <br>
+        <span class="name">Jenishaaa ❤️</span>
+    </h1>
+
+    <p class="intro">
+        Naya barsa, naya sapana,
+        naya khusi ra anek ramaila pal haru...
+        Yo barsa timro lagi sundar rahos. ❤️
+    </p>
+
+    <!-- COUNTDOWN -->
+
+    <div class="card">
+        <h2>🎆 New Year Countdown 🎆</h2>
+
+        <div class="countdown">
+            <div class="time">
+                <strong id="days">00</strong>
+                <span>DAYS</span>
+            </div>
+
+            <div class="time">
+                <strong id="hours">00</strong>
+                <span>HOURS</span>
+            </div>
+
+            <div class="time">
+                <strong id="minutes">00</strong>
+                <span>MINUTES</span>
+            </div>
+
+            <div class="time">
+                <strong id="seconds">00</strong>
+                <span>SECONDS</span>
+            </div>
+        </div>
+
+        <h2 id="newYearText"></h2>
+    </div>
+
+  
+</script>
+ <div class="section">
+<div class="gallery" id="gallery">
+<img src="photos/jenisha1.jpg" alt="Jenisha">
+<img src="photos/jenisha2.jpg" alt="Jenisha">
+<img src="photos/jenisha3.jpg" alt="Jenisha">
+<img src="photos/jenisha4.jpg" alt="Jenisha">
+<img src="photos/jenisha5.jpg" alt="Jenisha">
+<img src="photos/jenisha6.jpg" alt="Jenisha">
+<img src="photos/jenisha7.jpg" alt="Jenisha">
+<img src="photos/jenisha8.jpg" alt="Jenisha">
+ <img src="photos/jenisha9.jpg" alt="Jenisha">
+ <img src="photos/jenisha10.jpg" alt="Jenisha">
+ <img src="photos/jenisha11.jpg" alt="Jenisha">
+ <img src="photos/jenisha12.jpg" alt="Jenisha">
+ 
+</div>
+</div>
+
+
+    <!-- MUSIC PLAYER -->
+
+    <div class="card">
+        <h2>🎵 Our Special Music</h2>
+
+        <p>Choose a song that reminds you of beautiful memories. ❤️</p>
+
+        <label class="upload-label" for="musicUpload">
+            🎶 Choose Music
+        </label>
+
+        <input
+            type="file"
+            id="musicUpload"
+            accept="audio/*"
+        >
+
+        <p id="musicName">Yo mutu mero</p>
+
+        <audio id="player"<audio src="YTSave.to_YouTube_Media_rmOIe8XfDXY_Yabesh-Thapa-Yo-Mutu-Mero-OFFICIAL-MUSIC-VIDEO_010_256k.m4a" id="player" controls> </audio
+controls loop autoplay=">   </audio> 
+    </div>
+
+    <!-- SURPRISE LETTER -->
+
+    <div class="card">
+        <h2>💌 A Special Letter For You</h2>
+
+        <p> Thorai message timro lagi...</p>
+
+        <button onclick="openSurprise()">
+            🎁 Open Your Surprise
+        </button>
+
+        <div id="surprise">
+
+            <h2>Meri pyari Cutiepie Jenisha ❤️</h2>
+
+            <p>
+                Naya barsa ko dherai dherai
+                subhakamana meri pyari Bestu! ❤️
+                <br><br>
+
+                Bitaeko barsa ma jati sukai
+                utar chadhav aaye pani,
+                aaune yo naya barsa timro lagi
+                khusi, safalta ra sundar yaad harule
+                bharipurna hos.
+                <br><br>
+
+                Timile dekheka harek sapana pura
+                hudai jaaun. Timro harek din
+                muskan le bhariyeko hos.
+                <br><br>
+
+                Timro jindagima kahile khusiko
+                kami nahos. Timro harek prayasle
+                safalta paos.
+                <br><br>
+
+                Samaya jasto sukai hos,
+                ramro ra garo dubai samayema
+                ek arkalai bujhne, samman garne
+                ra hausala dine bani rahirahos.
+                <br><br>
+
+                Thank you for being a beautiful
+                part of my memories.
+                ❤️
+                <br><br>
+
+                <b>HAPPY NEW YEAR 2027! 🎆</b>
+
+                <br><br>
+
+                I love you Jenisha ❤️❤️
+                <br>
+                <b>Raman ❤️</b>
+            </p>
+
+        </div>
+    </div>
+
+    <footer>
+        Made with ❤️ Just For You, Jenisha
+        <br><br>
+        © 2027 | A Little Surprise From Raman
+    </footer>
+
+</div>
+
+<script>
+
+// NEW YEAR COUNTDOWN
+
+function updateCountdown() {
+
+    const target = new Date("2027-01-01T00:00:00+05:45");
+    const now = new Date();
+
+    let difference = target - now;
+
+    if (difference <= 0) {
+        document.getElementById("days").innerText = "00";
+        document.getElementById("hours").innerText = "00";
+        document.getElementById("minutes").innerText = "00";
+        document.getElementById("seconds").innerText = "00";
+
+        document.getElementById("newYearText").innerText =
+            "🎉 HAPPY NEW YEAR 2027! ❤️";
+
+        return;
+    }
+
+    const days = Math.floor(difference / 86400000);
+    const hours = Math.floor((difference % 86400000) / 3600000);
+    const minutes = Math.floor((difference % 3600000) / 60000);
+    const seconds = Math.floor((difference % 60000) / 1000);
+
+    document.getElementById("days").innerText = days;
+    document.getElementById("hours").innerText = hours;
+    document.getElementById("minutes").innerText = minutes;
+    document.getElementById("seconds").innerText = seconds;
+
+    document.getElementById("newYearText").innerText =
+        "A beautiful new beginning is coming ❤️";
+}
+
+updateCountdown();
+setInterval(updateCountdown, 1000);
+
+
+// PHOTO UPLOAD
+
+document.getElementById("photoUpload").addEventListener("change",
+function(event) {
+
+    const gallery = document.getElementById("gallery");
+
+    gallery.innerHTML = "";
+
+    Array.from(event.target.files).forEach(file => {
+
+        const image = document.createElement("img");
+
+        image.src = URL.createObjectURL(file);
+
+        gallery.appendChild(image);
+
+    });
+
+});
+
+
+// MUSIC UPLOAD
+
+document.getElementById("musicUpload").addEventListener("change",
+function(event) {
+
+    const file = event.target.files[0];
+
+    if (!file) return;
+
+    const player = document.getElementById("player");
+
+    player.src = URL.createObjectURL(file);
+
+    document.getElementById("musicName").innerText =
+        "🎵 " + file.name;
+
+    player.play().catch(() => {});
+
+});
+
+
+// SURPRISE MESSAGE
+
+function openSurprise() {
+
+    const message = document.getElementById("surprise");
+
+    message.style.display = "block";
+
+    message.scrollIntoView({
+        behavior: "smooth",
+        block: "center"
+    });
+
+}
+
+
+// FLOATING HEARTS
+
+function createHeart() {
+
+    const heart = document.createElement("div");
+
+    heart.className = "heart";
+
+    heart.innerHTML = ["❤️","💕","💗","💖","✨"][
+        Math.floor(Math.random() * 5)
+    ];
+
+    heart.style.left = Math.random() * 100 + "vw";
+
+    heart.style.fontSize =
+        (15 + Math.random() * 20) + "px";
+
+    heart.style.animationDuration =
+        (4 + Math.random() * 5) + "s";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => heart.remove(), 9000);
+
+}
+
+setInterval(createHeart, 500);
+
+</script>
+
+</body>
+</html>
